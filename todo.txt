@@ -1,3 +1,11 @@
-- add ITEC 233 Evaluation
+- add Fall ITEC 233 Evaluation
+- add Spring ITEC 233
 - switch cps ccna order
 - add quantum workshop
+- Add Ali's journal
+- add doi of any pending publications
+- add 2 IEEE reviews (2027 IEEE Internet Computing and 2027 IEEE Networking Letters)
+- add 3 DPU Artifacts
+- add Summer Google mentor
+- update publication files and list
+- add ONR Fall 2026
