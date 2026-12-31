@@ -9,3 +9,4 @@
 - add Summer Google mentor
 - update publication files and list
 - add ONR Fall 2026
+- fix name on CCNA
